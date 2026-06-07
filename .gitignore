@@ -1,0 +1,18 @@
+# 書頁原圖（雲端讀不到、體積大，不進 repo）
+photos/raw/
+
+# Anki 媒體走 AnkiWeb 同步，不走 git
+*.mp3
+media/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Obsidian 個人工作區狀態（保留 vault 設定本身可選）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# OS
+.DS_Store

@@ -1,0 +1,42 @@
+{
+  "updated": "2026-06-08",
+  "current_level": "N3",
+  "patterns": [
+    {
+      "id": "N3-023",
+      "pattern": "〜ことはない",
+      "level": "N3",
+      "track": "N3-1-23",
+      "learned_date": "2026-06-07",
+      "srs_stage": 0,
+      "next_review": "2026-06-08",
+      "lapses": 0,
+      "confusable_with": [],
+      "history": []
+    },
+    {
+      "id": "N3-024",
+      "pattern": "〜際（さい）に",
+      "level": "N3",
+      "track": "N3-1-24",
+      "learned_date": "2026-06-07",
+      "srs_stage": 0,
+      "next_review": "2026-06-08",
+      "lapses": 0,
+      "confusable_with": ["N3-025"],
+      "history": []
+    },
+    {
+      "id": "N3-025",
+      "pattern": "〜最中（さいちゅう）に",
+      "level": "N3",
+      "track": "N3-1-25",
+      "learned_date": "2026-06-07",
+      "srs_stage": 0,
+      "next_review": "2026-06-08",
+      "lapses": 0,
+      "confusable_with": ["N3-024"],
+      "history": []
+    }
+  ]
+}
